@@ -25,7 +25,6 @@ class Lista:
         print("None")
 
     def para_lista_python(self):
-        """Converte para lista comum para facilitar algoritmos lineares."""
         aux = []
         atual = self.head
         while atual:
@@ -34,9 +33,11 @@ class Lista:
         return aux
 
     def atualizar_dos_dados(self, lista_ordenada):
-        """Atualiza os valores dos nodos existentes com a lista ordenada."""
         atual = self.head
         for valor in lista_ordenada:
             if atual:
                 atual.valor = valor
                 atual = atual.proximo
+
+   
+    
