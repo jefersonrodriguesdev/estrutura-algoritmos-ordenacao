@@ -4,8 +4,10 @@ import algoritmos
 
 def criar_lista(valores):
     lista = Lista()
+
     for valor in valores:
         lista.add_valor(valor)
+
     return lista
 
 
@@ -42,8 +44,8 @@ if __name__ == "__main__":
     valores = [170, 45, 75, 90, 802, 24, 2, 66]
 
     print("\nAPRESENTAÇÃO DOS ALGORITMOS DE ORDENAÇÃO")
-    print("Estrutura: Lista Encadeada")
-    print("Foco: Merge Sort")
+    print("Estrutura: Lista Simplesmente Encadeada")
+    print("Foco principal: Merge Sort")
 
     testar_algoritmo("Merge Sort", algoritmos.merge_sort, valores)
 
@@ -54,6 +56,7 @@ if __name__ == "__main__":
     for nome in dir(algoritmos):
         if nome.endswith("_sort") and nome != "merge_sort":
             funcao = getattr(algoritmos, nome)
+
             if callable(funcao):
                 nome_formatado = nome.replace("_", " ").title()
                 testar_algoritmo(nome_formatado, funcao, valores)
