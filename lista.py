@@ -39,5 +39,18 @@ class Lista:
                 atual.valor = valor
                 atual = atual.proximo
 
-   
-    
+    def __str__(self):
+        atual = self.head
+        valores = []
+        while atual:
+            valores.append(str(atual.valor))
+            atual = atual.proximo
+        return " -> ".join(valores) + " -> None"
+
+    def __len__(self):
+        contador = 0
+        atual = self.head
+        while atual:
+            contador += 1
+            atual = atual.proximo
+        return contador
