@@ -1,24 +1,51 @@
-# Sistema de Processamento de Dados - Algoritmos de Ordenação
+# 📊 Sistema de Processamento de Dados - Algoritmos de Ordenação
 
-Este projeto implementa uma estrutura de dados de **Lista Simplesmente Encadeada** e diversos algoritmos de ordenação, desenvolvido como parte da disciplina de Estrutura de Dados.
+Este projeto implementa uma estrutura de dados baseada em **Lista Simplesmente Encadeada** e diversos algoritmos de ordenação, com foco em estudo de desempenho e manipulação de ponteiros.
 
-## 🚀 Tecnologias
+---
+
+## 🚀 Tecnologias Utilizadas
 - Python 3.x
-- Conceitos de Programação Orientada a Objetos (POO)
+- Programação Orientada a Objetos (POO)
 - Estruturas de Dados Encadeadas
 
-## 📊 Algoritmos Implementados
-- **Merge Sort**: Ordenação estável por divisão e conquista ($O(n \log n)$).
-- **Quick Sort**: Ordenação eficiente com particionamento por pivô.
-- **Counting Sort**: Ordenação linear para inteiros não negativos.
-- **Radix Sort**: Ordenação baseada na posição dos dígitos.
+---
 
-## 📁 Estrutura do Projeto
-- `nodo.py`: Definição da classe Nodo.
-- `lista.py`: Gerenciamento da estrutura da Lista Encadeada.
-- `algoritmos.py`: Implementação lógica dos algoritmos de ordenação.
-- `main.py`: Testes e demonstração de funcionamento.
+## 📚 Estrutura do Projeto
 
-## 🛠️ Como Executar
-1. Clone o repositório.
-2. Execute o comando: `python main.py`
+| Arquivo | Descrição |
+|--------|----------|
+| `nodo.py` | Representa um nó da lista encadeada |
+| `lista.py` | Implementação da lista encadeada |
+| `algoritmos.py` | Algoritmos de ordenação |
+| `main.py` | Execução e testes dos algoritmos |
+
+---
+
+## ⚙️ Algoritmos Implementados
+
+- **Merge Sort (principal)**  
+  - Estratégia: Divisão e Conquista  
+  - Complexidade: O(n log n)  
+  - Implementação adaptada para lista encadeada  
+
+- **Quick Sort**
+- **Counting Sort**
+- **Radix Sort**
+
+---
+
+## 🧠 Destaque do Projeto
+
+O principal foco é o **Merge Sort em lista encadeada**, que:
+
+- Divide a lista utilizando ponteiros
+- Evita uso de arrays auxiliares
+- Realiza merge eficiente diretamente nos nós
+
+---
+
+## ▶️ Como Executar
+
+```bash
+python main.py

@@ -1,4 +1,16 @@
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
+
+# Ambiente virtual
+venv/
+.env/
+
+# IDEs
 .vscode/
 .idea/
+
+# Sistema
+.DS_Store
+Thumbs.db
